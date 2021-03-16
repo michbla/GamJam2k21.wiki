@@ -1,5 +1,5 @@
-. Skład grupy: Michał Błaszczyński, Karol Hulka, Kacper Pałczyński
-. Temat projektu: Kopalniarze
+. Skład grupy: Kopalniarze: Michał "michbla" Błaszczyński, Karol "Slendar" Hulka, Kacper "Diegothic" Pałczyński
+. Temat projektu: Gam Jam
 . Rodzaj aplikacji: desktopowa/gra
 . Języki programowania i użyte technologie: C#, OpenTK
 . Krótki opis funkcjonalności: Dwuwymiarowa gra komputerowa z ortograficznym widokiem z boku w artystycznym stylu "Pixelart" w której celem jest jak najszybsze dokopanie się do jądra ziemi. Aby ten cel osiągnąć gracz wciela się w postać kopacza, który eksploruje podziemia w poszukiwaniu surowców, których używa do ulepszenia swojego wyposażenia, co pozwala mu na dostawanie się do coraz to niższych poziomów podziemi. Ograniczeniem w wydobywaniu będzie wytrzymałość gracza regenerująca się z każdym dniem. Koniec wytrzymałości oznacza koniec wydobycia w danym dniu i przejście do nowego dnia. Dodatkowo kopiąc gracz będzie zdobywał doświadczenie osiągając kolejne poziomy i zyskując punkty, które pozwolą zwiększyć statystyki gracza takie jak całkowita wytrzymałość. Zwyciężamy, gdy dokopiemy się na najniższy poziom tym samym docierając do jądra ziemi. Miarą tego, jak dobrze nam poszło będzie to, którego dnia w grze udało nam się osiągnąć zwycięstwo.
