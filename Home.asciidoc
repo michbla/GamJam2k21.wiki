@@ -8,4 +8,5 @@ Dodatkowo kopiąc gracz zdobywa doświadczenie osiągając kolejne poziomy i zys
   - całkowita ilość wytrzymałości
   - prędkość regeneracji wytrzymałości
   - szansę na podwójne złoto z surowca
+
 Zwyciężamy, gdy dokopiemy się na najniższy poziom tym samym docierając do jądra ziemi. Miarą tego, jak dobrze nam poszło jest to, w jakim czasie udało nam się tego dokonać.
